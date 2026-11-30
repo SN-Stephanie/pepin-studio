@@ -1,0 +1,4 @@
+:root { --bg: #FFF1F6; --ink: #22161C; --accent: #E0337A; }
+@media (prefers-color-scheme: dark) { :root { --bg: #22161C; --ink: #FFF1F6; } }
+body { background: var(--bg); color: var(--ink); font: 18px/1.6 system-ui, sans-serif; max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; }
+h1, h2 { line-height: 1.2; } h1 { color: var(--accent); } a { color: inherit; }
